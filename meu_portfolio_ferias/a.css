@@ -1,7 +1,73 @@
+*{
+    margin: 0px;
+    padding: 5px;
+}
+body{
+    background-color: rgb(130, 130, 130);
+}
 header .container{
-    color: red;
+    color: rgb(0, 0, 0);
     display: flex;
     justify-content: center;
     font-size: x-large;
-    padding-top: 8px;
+    margin: 20px 0;
+}
+
+.aa{
+    display: flex;
+    justify-content: space-evenly; 
+    align-items: flex-start; 
+    text-align: center;
+    margin-top: 20px;
+    gap: 100px;
+}
+
+
+.aa div{
+    display: flex;
+    flex-direction: column; 
+}
+.a{
+    display: flex;
+    justify-content: space-evenly; 
+    align-items: flex-start; 
+    text-align: center;
+    gap: 100px;
+    width: 300px;
+}
+
+.jogos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.jogo{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+h2 .botao{
+    background: none;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+.botao {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #565555;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #000000;
+    box-shadow: 0 0 15px #000000;
 }
