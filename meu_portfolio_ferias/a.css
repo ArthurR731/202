@@ -3,16 +3,21 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body{
     background-color: rgb(130, 130, 130);
     font-family: Arial, Helvetica, sans-serif;
 }
+
 header .container{
     display: flex;
     justify-content: center;
-    font-size: x-large;
+    align-items: center;
+    font-size: clamp(20px, 4vw, 32px);
     margin: 20px 0;
+    text-align: center;
 }
+
 .aa{
     display: flex;
     flex-direction: column;
@@ -20,21 +25,12 @@ header .container{
     gap: 25px;
     margin-top: 20px;
     text-align: center;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
 }
-.botao{
-    padding: 15px 45px;
-    background-color: #565555;
-    color: white;
-    border-radius: 10px;
-    transition: 0.3s;
-    cursor: pointer;
-    font-size: 22px;
-    font-weight: bold;
-}
-.botao:hover{
-    background-color: #000000;
-    box-shadow: 0 0 15px black;
-}
+
+.botao,
 .botao2{
     padding: 15px 45px;
     background-color: #565555;
@@ -42,29 +38,44 @@ header .container{
     border-radius: 10px;
     transition: 0.3s;
     cursor: pointer;
-    text-decoration: none;
-    display: inline-block;
     font-size: 22px;
     font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
 }
+
+.botao:hover,
 .botao2:hover{
     background-color: #000000;
     box-shadow: 0 0 15px black;
 }
+
 .jogos{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 30px;
     max-width: 1300px;
+    width: 90%;
     margin: 30px auto;
 }
+
 .jogos img{
     width: 100%;
-    height: 280px;
+    aspect-ratio: 16/9;
     object-fit: cover;
     border-radius: 12px;
     transition: 0.3s;
 }
+
 .jogos img:hover{
     transform: scale(1.05);
+}
+
+@media (max-width: 600px){
+    .botao,
+    .botao2{
+        font-size: 16px;
+        padding: 12px 25px;
+    }
 }
